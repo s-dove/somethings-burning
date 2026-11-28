@@ -26,7 +26,7 @@ export function IssueList({ issues, showProject, status, query, noProjects, mute
 }) {
   const [picked, setPicked] = useState<Set<number>>(new Set());
   if (!issues.length) {
-    const title = noProjects ? t("Connect your first service") : query ? t("No errors match “{query}”", { query }) : status === "open" ? t("Nothing is burning") : status === "all" ? t("No reported issues") : status === "resolved" ? t("No resolved issues") : t("No muted issues");
+    const title = noProjects ? t("Connect your first service") : query ? t("No errors match “{query}”", { query }) : status === "open" ? t("No open issues") : status === "all" ? t("No reported issues") : status === "resolved" ? t("No resolved issues") : t("No muted issues");
     const hint = noProjects ? t("Choose New project in the sidebar to get a DSN for your Sentry SDK.") : query ? t("Try a different error message or culprit.") : status === "open" ? t("New errors will appear here when your services report them.") : status === "muted" ? t("Muted issues keep counting events without sending alerts.") : t("Issues appear here as you report and triage errors.");
     return <div className="flex flex-col items-center rounded-card border border-dashed border-rule px-6 py-20 text-center"><Inbox className="mb-5 text-cinder" size={28} aria-hidden="true" /><h2>{title}</h2><p className="mt-2 max-w-[46ch] text-[13px] text-cinder">{hint}</p></div>;
   }

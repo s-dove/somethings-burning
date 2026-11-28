@@ -514,7 +514,7 @@ const ja: Record<string, string> = {
   "Issue unresolved": "イシューを未解決に戻しました",
   "Connect your first service": "最初のサービスを接続",
   "No errors match “{query}”": "「{query}」に一致するエラーはありません",
-  "Nothing is burning": "何も燃えていません",
+  "No open issues": "未解決のイシューはありません",
   "No reported issues": "報告されたイシューはありません",
   "No resolved issues": "解決済みのイシューはありません",
   "No muted issues": "ミュート中のイシューはありません",

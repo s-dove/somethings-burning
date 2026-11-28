@@ -514,7 +514,7 @@ const ko: Record<string, string> = {
   "Issue unresolved": "이슈를 미해결로 되돌렸습니다",
   "Connect your first service": "첫 서비스를 연결하세요",
   "No errors match “{query}”": "“{query}”와 일치하는 오류가 없습니다",
-  "Nothing is burning": "아무것도 불타고 있지 않습니다",
+  "No open issues": "미해결 이슈가 없습니다",
   "No reported issues": "보고된 이슈가 없습니다",
   "No resolved issues": "해결된 이슈가 없습니다",
   "No muted issues": "음소거된 이슈가 없습니다",

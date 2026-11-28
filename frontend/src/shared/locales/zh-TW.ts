@@ -514,7 +514,7 @@ const zh_TW: Record<string, string> = {
   "Issue unresolved": "問題已重新開啟",
   "Connect your first service": "接入你的第一個服務",
   "No errors match “{query}”": "沒有符合「{query}」的錯誤",
-  "Nothing is burning": "一切正常，沒有著火",
+  "No open issues": "沒有未解決的問題",
   "No reported issues": "沒有回報的問題",
   "No resolved issues": "沒有已解決的問題",
   "No muted issues": "沒有已靜音的問題",

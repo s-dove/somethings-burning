@@ -514,7 +514,7 @@ const pt_BR: Record<string, string> = {
   "Issue unresolved": "Problema reaberto",
   "Connect your first service": "Conecte seu primeiro serviço",
   "No errors match “{query}”": "Nenhum erro corresponde a “{query}”",
-  "Nothing is burning": "Nada está pegando fogo",
+  "No open issues": "Nenhum problema em aberto",
   "No reported issues": "Nenhum problema reportado",
   "No resolved issues": "Nenhum problema resolvido",
   "No muted issues": "Nenhum problema silenciado",
